@@ -1,5 +1,3 @@
-#Welcome to the WebCrawler wiki!
-
 ## MILESTONE 1
 
 * UML diagram
