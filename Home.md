@@ -9,3 +9,14 @@
 * page downloader - JSoup for downloading content of page 
 * page parser - filter for downloaded content 
 * TESTS  
+
+## MILESTONE 2
+
+* UML diagram correction
+* Composite for sentence parser
+* Defining depth of a search
+** view remake
+** search remake
+* Multithreading for different searches
+* Multithreading for basic pages in-depth crawling
+* TESTS
