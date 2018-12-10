@@ -15,8 +15,8 @@
 * UML diagram correction
 * Composite for sentence parser
 * Defining depth of a search
-+ &nbsp&nbsp view remake
-+ &nbsp&nbsp search remake
++ &nbsp;&nbsp; view remake
++ &nbsp;&nbsp; search remake
 * Multithreading for different searches
 * Multithreading for basic pages in-depth crawling
 * TESTS
