@@ -20,3 +20,11 @@
 * Multithreading for different searches
 * Multithreading for basic pages in-depth crawling
 * TESTS
+
+## MILESTONE 3
+
+* UML diagram correction according to changes in classes
+* Aggregation of query patterns into class
+* Code refactoring - class names, date of search etc
+* Hibernate - persistence of results
+* Diagram of results
