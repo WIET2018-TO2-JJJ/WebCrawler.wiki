@@ -28,3 +28,4 @@
 * Code refactoring - class names, date of search etc
 * Hibernate - persistence of results
 * Diagram of results
+* Pattern matching corrections
